@@ -20,7 +20,7 @@
     <log4j2.version>2.14.1</log4j2.version>           <!-- CVE-2021-44228 Log4Shell -->
     <snakeyaml.version>1.26</snakeyaml.version>       <!-- CVE-2022-1471 and others -->
     <jackson-bom.version>2.10.0</jackson-bom.version>  <!-- multiple deserialization CVEs (2.9.8 is incompatible with Boot 2.6 actuator) -->
-    <h2.version>1.4.199</h2.version>                  <!-- CVE-2021-42392 JNDI, console RCE -->
+    <h2.version>2.2.220</h2.version>                  <!-- CVE-2021-42392 JNDI, console RCE -->
     <tomcat.version>9.0.56</tomcat.version>
   </properties>
 
