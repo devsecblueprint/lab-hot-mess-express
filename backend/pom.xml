@@ -24,6 +24,17 @@
     <tomcat.version>9.0.56</tomcat.version>
   </properties>
 
+  <dependencyManagement>
+    <dependencies>
+      <!-- CVE-2025-48924: pin commons-lang3 (transitive via Spring Boot parent) to the fixed release -->
+      <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-lang3</artifactId>
+        <version>3.18.0</version>
+      </dependency>
+    </dependencies>
+  </dependencyManagement>
+
   <dependencies>
     <dependency>
       <groupId>org.springframework.boot</groupId>
