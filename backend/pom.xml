@@ -76,7 +76,7 @@
     <dependency>
       <groupId>com.alibaba</groupId>
       <artifactId>fastjson</artifactId>
-      <version>1.2.24</version> <!-- CVE-2017-18349 RCE -->
+      <version>1.2.48</version> <!-- CVE-2017-18349 RCE -->
     </dependency>
     <dependency>
       <groupId>io.jsonwebtoken</groupId>
