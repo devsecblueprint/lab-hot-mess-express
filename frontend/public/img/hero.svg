@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+  <defs>
+    <linearGradient id="fl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFBE00"/><stop offset="1" stop-color="#FF4B1F"/></linearGradient>
+  </defs>
+  <circle cx="420" cy="170" r="130" fill="#FF4B1F" opacity=".10"/>
+  <circle cx="120" cy="320" r="90" fill="#FFBE00" opacity=".07"/>
+  <!-- terminal window -->
+  <rect x="20" y="40" width="500" height="340" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="20" y="40" width="500" height="40" rx="18" fill="#161b22"/>
+  <rect x="20" y="62" width="500" height="18" fill="#161b22"/>
+  <circle cx="46" cy="60" r="6" fill="#FF5F56"/><circle cx="66" cy="60" r="6" fill="#FFBD2E"/><circle cx="86" cy="60" r="6" fill="#27C93F"/>
+  <text x="270" y="65" fill="#8b949e" font-size="13" text-anchor="middle">scan hot-mess-express</text>
+  <g font-size="14">
+    <text x="44" y="114" fill="#8b949e">$ <tspan fill="#e6edf3">trivy fs . &amp;&amp; semgrep --config auto</tspan></text>
+    <rect x="44" y="132" width="70" height="20" rx="4" fill="#FF4B1F"/><text x="79" y="147" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">CRITICAL</text>
+    <text x="126" y="147" fill="#e6edf3">CVE-2021-44228  log4j-core 2.14.1</text>
+    <rect x="44" y="164" width="70" height="20" rx="4" fill="#FF4B1F"/><text x="79" y="179" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">CRITICAL</text>
+    <text x="126" y="179" fill="#e6edf3">CWE-89   AuthController.java:37</text>
+    <rect x="44" y="196" width="70" height="20" rx="4" fill="#FF4B1F"/><text x="79" y="211" fill="#fff" font-size="11" font-weight="700" text-anchor="middle">CRITICAL</text>
+    <text x="126" y="211" fill="#e6edf3">CWE-78   UtilityController.java:39</text>
+    <rect x="44" y="228" width="70" height="20" rx="4" fill="#FFBE00"/><text x="79" y="243" fill="#0d1117" font-size="11" font-weight="700" text-anchor="middle">HIGH</text>
+    <text x="126" y="243" fill="#e6edf3">CWE-918  UtilityController.java:112</text>
+    <rect x="44" y="260" width="70" height="20" rx="4" fill="#FFBE00"/><text x="79" y="275" fill="#0d1117" font-size="11" font-weight="700" text-anchor="middle">HIGH</text>
+    <text x="126" y="275" fill="#e6edf3">CWE-798  application.properties:7</text>
+    <rect x="44" y="292" width="70" height="20" rx="4" fill="#30363d"/><text x="79" y="307" fill="#e6edf3" font-size="11" font-weight="700" text-anchor="middle">MEDIUM</text>
+    <text x="126" y="307" fill="#e6edf3">CWE-79   Reviews.jsx:43</text>
+    <text x="44" y="350" fill="#FF7A59" font-weight="700">✗ 100+ findings. Build failed.</text>
+  </g>
+  <!-- flame badge -->
+  <circle cx="490" cy="330" r="52" fill="#0d1117" stroke="#FFBE00" stroke-width="3"/>
+  <path d="M496 290c2 9-5 13-5 20 0 4 3 6 5 6 4 0 6-4 5-8 8 5 11 12 11 19 0 12-9 21-21 21s-21-9-21-19c0-9 6-13 10-19 1 4 3 5 5 5-2-11 5-17 11-25z" fill="url(#fl)"/>
+</svg>
